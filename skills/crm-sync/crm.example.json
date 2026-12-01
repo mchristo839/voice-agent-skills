@@ -1,0 +1,16 @@
+{
+  "crm": "hubspot",
+  "skip_web_calls": true,
+  "min_seconds": 0,
+  "tags": ["voice-agent"],
+  "booked_tag": "booked",
+  "not_booked_tag": "not-booked",
+  "include_recording": false,
+  "fields": {
+    "name": "caller_name",
+    "email": "email",
+    "reason": "reason",
+    "booked": "booked",
+    "callback_number": "callback_number"
+  }
+}
