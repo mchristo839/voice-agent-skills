@@ -1,0 +1,16 @@
+{
+  "business_name": "Harbour Lane Plumbing",
+  "booking_link": "https://example.com/book",
+  "time_zone": "America/Chicago",
+  "quiet_hours": { "start": "20:00", "end": "08:00" },
+  "delay_seconds": 45,
+  "min_seconds": 15,
+  "cooldown_hours": 24,
+  "max_age_hours": 12,
+  "agent_ids": [],
+  "text_on_fallback": false,
+  "templates": {
+    "missed": "Sorry we missed your call at {{business_name}}. Reply here and we'll call you back, or book a time: {{booking_link}} Reply STOP to opt out.",
+    "dropped": "Sorry, your call with {{business_name}} cut out. Reply here and we'll call you back, or book a time: {{booking_link}} Reply STOP to opt out."
+  }
+}
