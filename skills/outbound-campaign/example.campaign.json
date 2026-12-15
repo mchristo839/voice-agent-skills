@@ -1,0 +1,19 @@
+{
+  "name": "spring-service-reminders",
+  "contacts": "campaigns/contacts.csv",
+  "dnc_file": "agent/dnc.txt",
+  "from_number": "",
+  "agent_id": "",
+  "default_timezone": "America/Chicago",
+  "calling_window": { "start": "09:00", "end": "20:00" },
+  "calling_days": ["Mon", "Tue", "Wed", "Thu", "Fri"],
+  "max_attempts": 2,
+  "retry_after_hours": 4,
+  "concurrency": 1,
+  "gap_seconds": 20,
+  "max_calls_per_run": 50,
+  "poll_seconds": 5,
+  "dynamic_variables": {
+    "business_name": "Harbour Lane Plumbing"
+  }
+}
