@@ -1,0 +1,47 @@
+{
+  "business_name": "Harbour Lane Plumbing",
+  "timezone": "America/Chicago",
+  "clock": "12h",
+  "closing_soon_minutes": 15,
+  "hours": {
+    "mon": ["07:00-18:00"],
+    "tue": ["07:00-18:00"],
+    "wed": ["07:00-18:00"],
+    "thu": ["07:00-18:00"],
+    "fri": ["07:00-18:00"],
+    "sat": ["08:00-12:00"],
+    "sun": []
+  },
+  "holidays": [
+    { "date": "2027-01-01", "name": "New Year's Day" },
+    { "date": "2027-05-31", "name": "Memorial Day" },
+    { "date": "2027-07-05", "name": "Independence Day" },
+    { "date": "2027-09-06", "name": "Labor Day" },
+    { "date": "2027-11-25", "name": "Thanksgiving" },
+    { "date": "2027-11-26", "name": "the day after Thanksgiving", "hours": ["08:00-12:00"] },
+    { "from": "2027-12-24", "to": "2027-12-26", "name": "Christmas" }
+  ],
+  "flows": {
+    "open": {
+      "greeting": "Thanks for calling {{business_name}}, this is Ava. What's going on with your plumbing?",
+      "instructions": "The office is open until {{closes_at}}. Book visits for today or the next weekday. You can transfer the caller to the team if they ask for a person.",
+      "transfer_allowed": true
+    },
+    "closing_soon": {
+      "greeting": "Thanks for calling {{business_name}}, this is Ava. How can I help?",
+      "instructions": "The office closes at {{closes_at}}, in a few minutes. Don't offer a visit for today. Book the next weekday. Only transfer for an emergency.",
+      "transfer_allowed": "emergencies"
+    },
+    "closed": {
+      "greeting": "Thanks for calling {{business_name}}. The office is closed right now, but I'm Ava, the AI assistant, and I can still help.",
+      "instructions": "The office is closed and opens {{next_open}}. Water leaking right now, no water or sewage backing up is an emergency: transfer to the on-call plumber. For anything else, take the caller's name, number and the problem, and say the team will call back {{next_open}}. Never promise a visit tonight.",
+      "transfer_allowed": "emergencies"
+    },
+    "holiday": {
+      "greeting": "Thanks for calling {{business_name}}. We're closed today for {{holiday_name}}, but I'm Ava, the AI assistant, and I can still help.",
+      "instructions": "The office is closed for {{holiday_name}} and opens {{next_open}}. Emergencies go to the on-call plumber. Everything else: take a message and say the team will call back {{next_open}}.",
+      "transfer_allowed": "emergencies"
+    }
+  },
+  "reject_when_closed": false
+}
